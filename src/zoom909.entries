@@ -1,0 +1,137 @@
+# Puntos de entrada que el trazado NO puede deducir solo.
+0x4010   # INIT
+0x4F85   # gancho H.KEYI (0xFD9A): lo monta INIT en 402F-4037
+0x53C4   # tabla 0x53A4 de los giros del campo de estrellas, la del jp (hl) de 0x5B0C, 0
+0x53C7   # tabla 0x53A4 de los giros del campo de estrellas, la del jp (hl) de 0x5B0C, 1
+0x53CD   # tabla 0x53A4 de los giros del campo de estrellas, la del jp (hl) de 0x5B0C, 2
+0x53D3   # tabla 0x53A4 de los giros del campo de estrellas, la del jp (hl) de 0x5B0C, 3
+0x53D9   # tabla 0x53A4 de los giros del campo de estrellas, la del jp (hl) de 0x5B0C, 4
+0x53DC   # tabla 0x53A4 de los giros del campo de estrellas, la del jp (hl) de 0x5B0C, 5
+0x53E2   # tabla 0x53A4 de los giros del campo de estrellas, la del jp (hl) de 0x5B0C, 6
+0x53E8   # tabla 0x53A4 de los giros del campo de estrellas, la del jp (hl) de 0x5B0C, 7
+0x53EE   # tabla 0x53A4 de los giros del campo de estrellas, la del jp (hl) de 0x5B0C, 8
+0x53F1   # tabla 0x53A4 de los giros del campo de estrellas, la del jp (hl) de 0x5B0C, 9
+0x53F7   # tabla 0x53A4 de los giros del campo de estrellas, la del jp (hl) de 0x5B0C, 10
+0x53FD   # tabla 0x53A4 de los giros del campo de estrellas, la del jp (hl) de 0x5B0C, 11
+0x5403   # tabla 0x53A4 de los giros del campo de estrellas, la del jp (hl) de 0x5B0C, 12
+0x5406   # tabla 0x53A4 de los giros del campo de estrellas, la del jp (hl) de 0x5B0C, 13
+0x540C   # tabla 0x53A4 de los giros del campo de estrellas, la del jp (hl) de 0x5B0C, 14
+0x5412   # tabla 0x53A4 de los giros del campo de estrellas, la del jp (hl) de 0x5B0C, 15
+0x58A7   # tabla 0x589F, una rutina por escena, jp (hl) de 0x5B0C, 0
+0x58C6   # tabla 0x589F, una rutina por escena, jp (hl) de 0x5B0C, 1
+0x58CE   # tabla 0x589F, una rutina por escena, jp (hl) de 0x5B0C, 2
+0x58D5   # tabla 0x589F, una rutina por escena, jp (hl) de 0x5B0C, 3
+0x5B45   # tabla 0x5B0B de los objetos por tipo, jp (hl) de 0x5B0C; tipo menos 1, 0
+0x5BAA   # tabla 0x5B0B de los objetos por tipo, jp (hl) de 0x5B0C; tipo menos 1, 1
+0x5BC6   # tabla 0x5B0B de los objetos por tipo, jp (hl) de 0x5B0C; tipo menos 1, 2
+0x5BEE   # tabla 0x5B0B de los objetos por tipo, jp (hl) de 0x5B0C; tipo menos 1, 3
+0x5C1E   # tabla 0x5B0B de los objetos por tipo, jp (hl) de 0x5B0C; tipo menos 1, 4
+0x5C3D   # tabla 0x5B0B de los objetos por tipo, jp (hl) de 0x5B0C; tipo menos 1, 5
+0x5C5A   # tabla 0x5B0B de los objetos por tipo, jp (hl) de 0x5B0C; tipo menos 1, 6
+0x5C79   # tabla 0x5B0B de los objetos por tipo, jp (hl) de 0x5B0C; tipo menos 1, 7
+0x5CE6   # tabla 0x5B0B de los objetos por tipo, jp (hl) de 0x5B0C; tipo menos 1, 8
+0x5D06   # tabla 0x5B0B de los objetos por tipo, jp (hl) de 0x5B0C; tipo menos 1, 9
+0x5D27   # tabla 0x5B0B de los objetos por tipo, jp (hl) de 0x5B0C; tipo menos 1, 10
+0x5D52   # tabla 0x5B0B de los objetos por tipo, jp (hl) de 0x5B0C; tipo menos 1, 11
+0x5D55   # tabla 0x5B0B de los objetos por tipo, jp (hl) de 0x5B0C; tipo menos 1, 12
+0x5D83   # tabla 0x5B0B de los objetos por tipo, jp (hl) de 0x5B0C; tipo menos 1, 13
+0x5DA9   # tabla 0x5B0B de los objetos por tipo, jp (hl) de 0x5B0C; tipo menos 1, 14
+0x5E29   # tabla 0x5B0B de los objetos por tipo, jp (hl) de 0x5B0C; tipo menos 1, 15
+0x5E9F   # tabla 0x5B0B de los objetos por tipo, jp (hl) de 0x5B0C; tipo menos 1, 16
+0x5F04   # tabla 0x5B0B de los objetos por tipo, jp (hl) de 0x5B0C; tipo menos 1, 17
+0x5F4B   # tabla 0x5B0B de los objetos por tipo, jp (hl) de 0x5B0C; tipo menos 1, 18
+0x5F85   # tabla 0x5B0B de los objetos por tipo, jp (hl) de 0x5B0C; tipo menos 1, 19
+0x5F88   # tabla 0x5B0B de los objetos por tipo, jp (hl) de 0x5B0C; tipo menos 1, 20
+0x5F9D   # tabla 0x5B0B de los objetos por tipo, jp (hl) de 0x5B0C; tipo menos 1, 21
+0x5FB2   # tabla 0x5B0B de los objetos por tipo, jp (hl) de 0x5B0C; tipo menos 1, 22
+0x5FC7   # tabla 0x5B0B de los objetos por tipo, jp (hl) de 0x5B0C; tipo menos 1, 23
+0x5FDC   # tabla 0x5B0B de los objetos por tipo, jp (hl) de 0x5B0C; tipo menos 1, 24
+0x5FEA   # tabla 0x5B0B de los objetos por tipo, jp (hl) de 0x5B0C; tipo menos 1, 25
+0x6049   # tabla 0x5B0B de los objetos por tipo, jp (hl) de 0x5B0C; tipo menos 1, 26
+0x6091   # tabla 0x5B0B de los objetos por tipo, jp (hl) de 0x5B0C; tipo menos 1, 27
+!reubica 0x7434 0x756D 0xE500   # rutinas de VRAM: 0x7410 las copia a la RAM y les pone el puerto del VDP
+0x595B   # tabla 0x594F, figuras de naves, jp (hl) de 0x5B0C, 0
+0x5962   # tabla 0x594F, figuras de naves, jp (hl) de 0x5B0C, 1
+0x5955   # tabla 0x594F, figuras de naves, jp (hl) de 0x5B0C, 2
+0x6246   # tabla 0x623E, donde aparece el enemigo, por escena, jp (hl) de 0x5B0C, 0
+0x625B   # tabla 0x623E, donde aparece el enemigo, por escena, jp (hl) de 0x5B0C, 1
+0x629E   # tabla 0x623E, donde aparece el enemigo, por escena, jp (hl) de 0x5B0C, 3
+0x67A1   # tabla 0x67B5, hasta donde llega el tiro, por escena, jp (hl) de 0x5B0C, 0
+0x67A7   # tabla 0x67B5, hasta donde llega el tiro, por escena, jp (hl) de 0x5B0C, 1
+0x67AD   # tabla 0x67B5, hasta donde llega el tiro, por escena, jp (hl) de 0x5B0C, 3
+0x6920   # tabla 0x6918, por escena, jp (hl) de 0x5B0C, 0
+0x6939   # tabla 0x6918, por escena, jp (hl) de 0x5B0C, 1
+0x6946   # tabla 0x6918, por escena, jp (hl) de 0x5B0C, 3
+0x69F7   # tabla 0x69BD de choques por tipo de objeto, jp (hl) de 0x5B0C; tipo menos 1, 0
+0x6A9C   # tabla 0x69BD de choques por tipo de objeto, jp (hl) de 0x5B0C; tipo menos 1, 1
+0x6AE9   # tabla 0x69BD de choques por tipo de objeto, jp (hl) de 0x5B0C; tipo menos 1, 2
+0x6B42   # tabla 0x69BD de choques por tipo de objeto, jp (hl) de 0x5B0C; tipo menos 1, 3
+0x6B43   # tabla 0x69BD de choques por tipo de objeto, jp (hl) de 0x5B0C; tipo menos 1, 4
+0x6B9B   # tabla 0x69BD de choques por tipo de objeto, jp (hl) de 0x5B0C; tipo menos 1, 7
+0x6BBE   # tabla 0x69BD de choques por tipo de objeto, jp (hl) de 0x5B0C; tipo menos 1, 8
+0x6BF6   # tabla 0x69BD de choques por tipo de objeto, jp (hl) de 0x5B0C; tipo menos 1, 12
+0x6C53   # tabla 0x69BD de choques por tipo de objeto, jp (hl) de 0x5B0C; tipo menos 1, 14
+0x6C99   # tabla 0x69BD de choques por tipo de objeto, jp (hl) de 0x5B0C; tipo menos 1, 15
+0x6C9A   # tabla 0x69BD de choques por tipo de objeto, jp (hl) de 0x5B0C; tipo menos 1, 20
+0x6CB2   # tabla 0x69BD de choques por tipo de objeto, jp (hl) de 0x5B0C; tipo menos 1, 21
+0x6CCA   # tabla 0x69BD de choques por tipo de objeto, jp (hl) de 0x5B0C; tipo menos 1, 22
+0x6CE2   # tabla 0x69BD de choques por tipo de objeto, jp (hl) de 0x5B0C; tipo menos 1, 23
+0x6D0E   # tabla 0x69BD de choques por tipo de objeto, jp (hl) de 0x5B0C; tipo menos 1, 24
+0x6E82   # tabla 0x6E72, por direccion, jp (hl) de 0x5B0C, 0
+0x6EEC   # tabla 0x6E72, por direccion, jp (hl) de 0x5B0C, 1
+0x6E9E   # tabla 0x6E72, por direccion, jp (hl) de 0x5B0C, 2
+0x6EFA   # tabla 0x6E72, por direccion, jp (hl) de 0x5B0C, 3
+0x6EBA   # tabla 0x6E72, por direccion, jp (hl) de 0x5B0C, 4
+0x6F08   # tabla 0x6E72, por direccion, jp (hl) de 0x5B0C, 5
+0x6ED3   # tabla 0x6E72, por direccion, jp (hl) de 0x5B0C, 6
+0x6F16   # tabla 0x6E72, por direccion, jp (hl) de 0x5B0C, 7
+0x6F30   # tabla 0x6F52, giro, jp (hl) de 0x5B0C, 0
+0x6F2A   # tabla 0x6F52, giro, jp (hl) de 0x5B0C, 1
+0x6F24   # tabla 0x6F52, giro, jp (hl) de 0x5B0C, 2
+0x6FC7   # tabla 0x6FA7, borde por el que entra, jp (hl) de 0x5B0C, 0
+0x6FD7   # tabla 0x6FA7, borde por el que entra, jp (hl) de 0x5B0C, 1
+0x6FE1   # tabla 0x6FA7, borde por el que entra, jp (hl) de 0x5B0C, 4
+0x6FF1   # tabla 0x6FA7, borde por el que entra, jp (hl) de 0x5B0C, 5
+0x6FFB   # tabla 0x6FA7, borde por el que entra, jp (hl) de 0x5B0C, 8
+0x700B   # tabla 0x6FA7, borde por el que entra, jp (hl) de 0x5B0C, 9
+0x7015   # tabla 0x6FA7, borde por el que entra, jp (hl) de 0x5B0C, 12
+0x7025   # tabla 0x6FA7, borde por el que entra, jp (hl) de 0x5B0C, 13
+0x703D   # tabla 0x7035, borde, jp (hl) de 0x5B0C, 0
+0x7044   # tabla 0x7035, borde, jp (hl) de 0x5B0C, 1
+0x704C   # tabla 0x7035, borde, jp (hl) de 0x5B0C, 2
+0x7054   # tabla 0x7035, borde, jp (hl) de 0x5B0C, 3
+0x722A   # tabla 0x7224, fin de escena, jp (hl) de 0x5B0C, 0
+0x7230   # tabla 0x7224, fin de escena, jp (hl) de 0x5B0C, 1
+0x7237   # tabla 0x7224, fin de escena, jp (hl) de 0x5B0C, 2
+0xB2F4   # tabla 0xB2D6 de los sonidos, la del jp (hl) de 0xB2C6; el numero esta en 0xB2C7, 0
+0xB30D   # tabla 0xB2D6 de los sonidos, la del jp (hl) de 0xB2C6; el numero esta en 0xB2C7, 1
+0xB326   # tabla 0xB2D6 de los sonidos, la del jp (hl) de 0xB2C6; el numero esta en 0xB2C7, 2
+0xB33F   # tabla 0xB2D6 de los sonidos, la del jp (hl) de 0xB2C6; el numero esta en 0xB2C7, 3
+0xB358   # tabla 0xB2D6 de los sonidos, la del jp (hl) de 0xB2C6; el numero esta en 0xB2C7, 4
+0xB369   # tabla 0xB2D6 de los sonidos, la del jp (hl) de 0xB2C6; el numero esta en 0xB2C7, 5
+0xB380   # tabla 0xB2D6 de los sonidos, la del jp (hl) de 0xB2C6; el numero esta en 0xB2C7, 6
+0xB38E   # tabla 0xB2D6 de los sonidos, la del jp (hl) de 0xB2C6; el numero esta en 0xB2C7, 7
+0xB3AA   # tabla 0xB2D6 de los sonidos, la del jp (hl) de 0xB2C6; el numero esta en 0xB2C7, 8
+0xB3C7   # tabla 0xB2D6 de los sonidos, la del jp (hl) de 0xB2C6; el numero esta en 0xB2C7, 9
+0xB3D8   # tabla 0xB2D6 de los sonidos, la del jp (hl) de 0xB2C6; el numero esta en 0xB2C7, 10
+0xB3EE   # tabla 0xB2D6 de los sonidos, la del jp (hl) de 0xB2C6; el numero esta en 0xB2C7, 11
+0xB3FF   # tabla 0xB2D6 de los sonidos, la del jp (hl) de 0xB2C6; el numero esta en 0xB2C7, 12
+0xB410   # tabla 0xB2D6 de los sonidos, la del jp (hl) de 0xB2C6; el numero esta en 0xB2C7, 13
+0xB42D   # tabla 0xB2D6 de los sonidos, la del jp (hl) de 0xB2C6; el numero esta en 0xB2C7, 14
+0xB67F   # tabla 0xB65F de las ordenes 0xE0 a 0xEF del sonido, la del jp (hl) de 0xB65A, 0
+0xB68C   # tabla 0xB65F de las ordenes 0xE0 a 0xEF del sonido, la del jp (hl) de 0xB65A, 1
+0xB6BB   # tabla 0xB65F de las ordenes 0xE0 a 0xEF del sonido, la del jp (hl) de 0xB65A, 2
+0xB691   # tabla 0xB65F de las ordenes 0xE0 a 0xEF del sonido, la del jp (hl) de 0xB65A, 3
+0xB698   # tabla 0xB65F de las ordenes 0xE0 a 0xEF del sonido, la del jp (hl) de 0xB65A, 4
+0xB69D   # tabla 0xB65F de las ordenes 0xE0 a 0xEF del sonido, la del jp (hl) de 0xB65A, 5
+0xB6A3   # tabla 0xB65F de las ordenes 0xE0 a 0xEF del sonido, la del jp (hl) de 0xB65A, 6
+0xB6A9   # tabla 0xB65F de las ordenes 0xE0 a 0xEF del sonido, la del jp (hl) de 0xB65A, 7
+0xB6AF   # tabla 0xB65F de las ordenes 0xE0 a 0xEF del sonido, la del jp (hl) de 0xB65A, 8
+0xB6B5   # tabla 0xB65F de las ordenes 0xE0 a 0xEF del sonido, la del jp (hl) de 0xB65A, 9
+0xB6EE   # tabla 0xB65F de las ordenes 0xE0 a 0xEF del sonido, la del jp (hl) de 0xB65A, 10
+0xB709   # tabla 0xB65F de las ordenes 0xE0 a 0xEF del sonido, la del jp (hl) de 0xB65A, 11
+0xB71C   # tabla 0xB65F de las ordenes 0xE0 a 0xEF del sonido, la del jp (hl) de 0xB65A, 12
+0xB6C8   # tabla 0xB65F de las ordenes 0xE0 a 0xEF del sonido, la del jp (hl) de 0xB65A, 13
+0xB684   # tabla 0xB65F de las ordenes 0xE0 a 0xEF del sonido, la del jp (hl) de 0xB65A, 14
+0xB6DA   # tabla 0xB65F de las ordenes 0xE0 a 0xEF del sonido, la del jp (hl) de 0xB65A, 15
+0xB65B   # direccion de vuelta que 0xB648 mete en la pila antes del jp (hl) de 0xB65A
